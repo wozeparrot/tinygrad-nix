@@ -185,5 +185,6 @@ buildPythonPackage {
     "test_pad_replicate_mode"
     "test_index_wmma_after_range"
     "test_gpu_we_dont_have"
+    "test_pad_reflect_mode"
   ];
 }
