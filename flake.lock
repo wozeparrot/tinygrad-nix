@@ -59,11 +59,11 @@
     "tinygrad": {
       "flake": false,
       "locked": {
-        "lastModified": 1797558179,
-        "narHash": "sha256-+Z50UEP/lod9dsw4JKd5nx7lox/TxSk/uY2xYOWC8ec=",
+        "lastModified": 1797592069,
+        "narHash": "sha256-F7e25FMJBNblweefAnPAQ+xdj0M1VaUFnHKhn8UCnGQ=",
         "owner": "tinygrad",
         "repo": "tinygrad",
-        "rev": "fea5fa2fa3cda72bfe1c9b79f74fe489d3d7c0eb",
+        "rev": "7c1775a11b865087fbfb4203c27beb5e0edc4aa8",
         "type": "github"
       },
       "original": {
